@@ -212,6 +212,6 @@ labs:
     week: Week 15
     date: 4/28
     title: Final Review
-    assigned: false
+    assigned: true
 #    slides: FinalLab.pdf
     slide_msg: See shared folder
